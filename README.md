@@ -1,3 +1,5 @@
+**本项目已正式迁移至：**[https://github.com/c-poet/patch-assistant-go](https://github.com/c-poet/patch-assistant-go)
+
 # 🔧 PatchAssistant4J (补丁助手) By CPoet
 
 ### 📜 说明
